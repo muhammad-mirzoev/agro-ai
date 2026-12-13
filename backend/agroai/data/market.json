@@ -1,0 +1,426 @@
+{
+ "demo": true,
+ "note": "Demo listings for the prototype: names, prices and contacts are examples, not real offers. Crop prices and yields come from prices.json (sourced).",
+ "machines": [
+  {
+   "id": "mtz82",
+   "kind": "tractor",
+   "model": "MTЗ-82",
+   "basin": "talas",
+   "somPerDay": 6500,
+   "haPerDay": 6,
+   "operator": true
+  },
+  {
+   "id": "jd6b",
+   "kind": "tractor",
+   "model": "John Deere 6B",
+   "basin": "chuy",
+   "somPerDay": 12000,
+   "haPerDay": 10,
+   "operator": true
+  },
+  {
+   "id": "belarus1221",
+   "kind": "tractor",
+   "model": "Belarus-1221",
+   "basin": "issykkul",
+   "somPerDay": 9000,
+   "haPerDay": 8,
+   "operator": true
+  },
+  {
+   "id": "sz36",
+   "kind": "seeder",
+   "model": "СЗ-3.6",
+   "basin": "talas",
+   "somPerDay": 3500,
+   "haPerDay": 25,
+   "operator": false
+  },
+  {
+   "id": "amazone",
+   "kind": "seeder",
+   "model": "Amazone D9",
+   "basin": "chuy",
+   "somPerDay": 8000,
+   "haPerDay": 40,
+   "operator": true
+  },
+  {
+   "id": "op2000",
+   "kind": "sprayer",
+   "model": "ОП-2000",
+   "basin": "naryn",
+   "somPerDay": 3000,
+   "haPerDay": 50,
+   "operator": false
+  },
+  {
+   "id": "fendt",
+   "kind": "sprayer",
+   "model": "Fendt Rogator",
+   "basin": "chuy",
+   "somPerDay": 15000,
+   "haPerDay": 120,
+   "operator": true
+  },
+  {
+   "id": "claas",
+   "kind": "combine",
+   "model": "Claas Lexion",
+   "basin": "talas",
+   "somPerDay": 25000,
+   "haPerDay": 20,
+   "operator": true
+  },
+  {
+   "id": "enisey",
+   "kind": "combine",
+   "model": "Енисей-1200",
+   "basin": "chuy",
+   "somPerDay": 14000,
+   "haPerDay": 12,
+   "operator": true
+  },
+  {
+   "id": "kamaz",
+   "kind": "truck",
+   "model": "КАМАЗ-самосвал",
+   "basin": "talas",
+   "somPerDay": 9000,
+   "haPerDay": null,
+   "operator": true
+  },
+  {
+   "id": "gaz",
+   "kind": "truck",
+   "model": "ГАЗон Next",
+   "basin": "issykkul",
+   "somPerDay": 6000,
+   "haPerDay": null,
+   "operator": true
+  }
+ ],
+ "buyers": [
+  {
+   "id": "talasdan",
+   "type": "mill",
+   "crops": [
+    "wheat"
+   ],
+   "name": "Талас-Дан",
+   "basin": "talas",
+   "factor": 1.04,
+   "minTons": 10,
+   "payDays": 7,
+   "pickup": true
+  },
+  {
+   "id": "chuymill",
+   "type": "mill",
+   "crops": [
+    "wheat",
+    "barley"
+   ],
+   "name": "Чуй Тегирмен",
+   "basin": "chuy",
+   "factor": 1.08,
+   "minTons": 30,
+   "payDays": 14,
+   "pickup": false
+  },
+  {
+   "id": "talascoop",
+   "type": "coop",
+   "crops": [
+    "wheat",
+    "barley",
+    "maize",
+    "beans"
+   ],
+   "name": "Кооператив «Агро-Талас»",
+   "basin": "talas",
+   "factor": 0.96,
+   "minTons": 1,
+   "payDays": 3,
+   "pickup": true
+  },
+  {
+   "id": "issykfeed",
+   "type": "feed",
+   "crops": [
+    "barley",
+    "maize"
+   ],
+   "name": "Ысык-Кёл Корм",
+   "basin": "issykkul",
+   "factor": 1.0,
+   "minTons": 5,
+   "payDays": 10,
+   "pickup": true
+  },
+  {
+   "id": "chuysugar",
+   "type": "sugar",
+   "crops": [
+    "sugarbeet"
+   ],
+   "name": "Чуй Кант",
+   "basin": "chuy",
+   "factor": 1.0,
+   "minTons": 20,
+   "payDays": 10,
+   "pickup": false
+  },
+  {
+   "id": "talaspot",
+   "type": "trader",
+   "crops": [
+    "potato"
+   ],
+   "name": "Картошка-Опт Талас",
+   "basin": "talas",
+   "factor": 0.95,
+   "minTons": 3,
+   "payDays": 2,
+   "pickup": true
+  },
+  {
+   "id": "oshbazaar",
+   "type": "trader",
+   "crops": [
+    "potato",
+    "beans"
+   ],
+   "name": "Ош Базар Опт",
+   "basin": "karadarya",
+   "factor": 1.12,
+   "minTons": 8,
+   "payDays": 5,
+   "pickup": false
+  },
+  {
+   "id": "safoil",
+   "type": "oil",
+   "crops": [
+    "safflower"
+   ],
+   "name": "Майлуу Чуй",
+   "basin": "chuy",
+   "factor": 1.0,
+   "minTons": 2,
+   "payDays": 7,
+   "pickup": true
+  }
+ ],
+ "goods": [
+  {
+   "id": "g1",
+   "cat": "seeds",
+   "crop": "wheat",
+   "brand": "Агро-Семена Талас",
+   "basin": "talas",
+   "unit": "kg",
+   "somPerUnit": 38
+  },
+  {
+   "id": "g2",
+   "cat": "seeds",
+   "crop": "barley",
+   "brand": "Агро-Семена Талас",
+   "basin": "talas",
+   "unit": "kg",
+   "somPerUnit": 32
+  },
+  {
+   "id": "g3",
+   "cat": "seeds",
+   "crop": "beans",
+   "brand": "Фасоль-Центр",
+   "basin": "talas",
+   "unit": "kg",
+   "somPerUnit": 120
+  },
+  {
+   "id": "g4",
+   "cat": "seeds",
+   "crop": "potato",
+   "brand": "Элита-Картофель",
+   "basin": "issykkul",
+   "unit": "kg",
+   "somPerUnit": 45
+  },
+  {
+   "id": "g5",
+   "cat": "fertilizer",
+   "crop": null,
+   "brand": "Азот-Плюс (аммиачная селитра)",
+   "basin": "chuy",
+   "unit": "kg",
+   "somPerUnit": 42
+  },
+  {
+   "id": "g6",
+   "cat": "fertilizer",
+   "crop": null,
+   "brand": "ФосАгро-КР (аммофос)",
+   "basin": "chuy",
+   "unit": "kg",
+   "somPerUnit": 58
+  },
+  {
+   "id": "g7",
+   "cat": "protection",
+   "crop": "wheat",
+   "brand": "Гербицид «Чистое поле»",
+   "basin": "talas",
+   "unit": "l",
+   "somPerUnit": 950
+  },
+  {
+   "id": "g8",
+   "cat": "protection",
+   "crop": "potato",
+   "brand": "Фунгицид «Щит»",
+   "basin": "issykkul",
+   "unit": "kg",
+   "somPerUnit": 1800
+  },
+  {
+   "id": "g9",
+   "cat": "feed",
+   "crop": null,
+   "brand": "Комбикорм «Сыбага»",
+   "basin": "naryn",
+   "unit": "kg",
+   "somPerUnit": 28
+  },
+  {
+   "id": "g10",
+   "cat": "parts",
+   "crop": null,
+   "brand": "Запчасти МТЗ (комплект ТО)",
+   "basin": "talas",
+   "unit": "pcs",
+   "somPerUnit": 4200
+  },
+  {
+   "id": "g11",
+   "cat": "parts",
+   "crop": null,
+   "brand": "Ножи жатки Claas",
+   "basin": "chuy",
+   "unit": "pcs",
+   "somPerUnit": 7600
+  },
+  {
+   "id": "g12",
+   "cat": "drip",
+   "crop": null,
+   "brand": "Капельная лента 16 мм, 1000 м",
+   "basin": "chuy",
+   "unit": "pcs",
+   "somPerUnit": 5200
+  }
+ ],
+ "costsSomHa": {
+  "wheat": {
+   "seeds": 6000,
+   "fertilizer": 7000,
+   "protection": 2500,
+   "machinery": 9000,
+   "labour": 3500
+  },
+  "barley": {
+   "seeds": 5500,
+   "fertilizer": 6000,
+   "protection": 2000,
+   "machinery": 8500,
+   "labour": 3000
+  },
+  "maize": {
+   "seeds": 7500,
+   "fertilizer": 9000,
+   "protection": 3000,
+   "machinery": 11000,
+   "labour": 5000
+  },
+  "beans": {
+   "seeds": 12000,
+   "fertilizer": 3000,
+   "protection": 3500,
+   "machinery": 8500,
+   "labour": 6000
+  },
+  "potato": {
+   "seeds": 45000,
+   "fertilizer": 14000,
+   "protection": 9000,
+   "machinery": 15000,
+   "labour": 22000
+  },
+  "sugarbeet": {
+   "seeds": 9000,
+   "fertilizer": 10000,
+   "protection": 5000,
+   "machinery": 14000,
+   "labour": 12000
+  },
+  "safflower": {
+   "seeds": 3500,
+   "fertilizer": 3500,
+   "protection": 1500,
+   "machinery": 7500,
+   "labour": 2500
+  }
+ },
+ "support": [
+  {
+   "id": "seasonCredit",
+   "who": [
+    "farmer",
+    "manager"
+   ],
+   "maxHa": null,
+   "needs": [
+    "farmField",
+    "bankAccount"
+   ]
+  },
+  {
+   "id": "machineLeasing",
+   "who": [
+    "farmer",
+    "manager"
+   ],
+   "maxHa": null,
+   "needs": [
+    "farmField",
+    "businessReg"
+   ]
+  },
+  {
+   "id": "dripGrant",
+   "who": [
+    "farmer",
+    "manager"
+   ],
+   "maxHa": 20,
+   "needs": [
+    "waterSource",
+    "plan"
+   ]
+  },
+  {
+   "id": "startFarmer",
+   "who": [
+    "farmer"
+   ],
+   "maxHa": 5,
+   "needs": [
+    "idDocs"
+   ]
+  }
+ ]
+}
